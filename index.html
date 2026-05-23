@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Thiệp mời sinh nhật cao cấp - trang sự kiện VIP với thiết kế sang trọng, countdown, gallery và RSVP.">
+  <meta name="keywords" content="thiệp mời, sinh nhật, RSVP, sự kiện, cao cấp">
+  <title>Thiệp Mời Sinh Nhật - Lễ Kỷ Niệm VIP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <meta name="robots" content="index,follow">
+</head>
+<body>
+
+  <div id="preloader" class="preloader">
+    <div class="loader">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <p>Đang tải thiệp...</p>
+  </div>
+
+  <div id="openCard" class="open-card">
+    <div class="open-content">
+      <h1>Thiệp Mời</h1>
+      <p>Chào mừng đến với buổi tiệc sinh nhật VIP</p>
+      <button id="openBtn" class="btn-gold">Mở thiệp</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5a5b6d6fbb.mp3?filename=relaxing-ambient-11138.mp3" loop></audio>
+
+  <header class="hero" id="home">
+    <canvas id="particles"></canvas>
+    <div class="hero-inner container">
+      <div class="hero-text" data-aos="fade-up">
+        <p class="subtle">Kính mời</p>
+        <h2 class="host-name">Nguyễn Minh - Sinh nhật lần thứ 30</h2>
+        <p class="meta"><i class="fa-regular fa-calendar"></i> 15 Tháng 9, 2026 &nbsp; • &nbsp; <i class="fa-regular fa-clock"></i> 19:00</p>
+        <p class="meta"><i class="fa-solid fa-location-dot"></i> Khách sạn Grand Hà Nội</p>
+        <div class="cta">
+          <a href="#gallery" class="btn btn-outline">Xem thư viện</a>
+        </div>
+      </div>
+
+      <div class="countdown" data-aos="fade-left">
+        <h3>Đếm ngược đến ngày</h3>
+        <div id="countdown">
+          <div><span id="days">00</span><small>Ngày</small></div>
+          <div><span id="hours">00</span><small>Giờ</small></div>
+          <div><span id="minutes">00</span><small>Phút</small></div>
+          <div><span id="seconds">00</span><small>Giây</small></div>
+        </div>
+      </div>
+    </div>
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music"><i class="fa-solid fa-music"></i></button>
+  </header>
+
+  <main>
+    <section class="section about container" id="about" data-aos="fade-up">
+      <h4 class="section-title">Về sự kiện</h4>
+      <p class="lead">Mời bạn đến chung vui trong buổi tiệc sinh nhật ấm cúng nhưng sang trọng của <strong>Nguyễn Minh</strong>. Buổi tiệc gồm tiệc tối, âm nhạc, và nhiều hoạt náo thú vị.</p>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <h4 class="section-title container" data-aos="fade-up">Thư viện ảnh</h4>
+      <div class="slider container" data-aos="zoom-in">
+        <button class="slide-btn prev" id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="slides" id="slides">
+          <img src="https://images.unsplash.com/photo-1502945015378-4a4b8b5d0b59?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b06d2a6f0b0f4903c3c8c6a5a1a6c3d" alt="party-1">
+          <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070dd6?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=8c606b6c6d3a1e9f3b0d6e1b2a6b7c9d" alt="party-2">
+          <img src="https://images.unsplash.com/photo-1534790566855-4cb788d389ec?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6e3f3a6f7a9b8c0d1e2f3a4b5c6d7e8f" alt="party-3">
+        </div>
+        <button class="slide-btn next" id="next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- RSVP removed as requested -->
+
+    <section class="section map container" data-aos="fade-up">
+      <h4 class="section-title">Địa điểm</h4>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=Hanoi%20Opera%20House&output=embed" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Nguyễn Minh — Thiệp mời cao cấp. Thiết kế bởi team VIP Events</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
